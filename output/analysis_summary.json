@@ -1,0 +1,32 @@
+{
+  "generated_at": "2025-12-12T05:24:58.621305",
+  "data_points": 5139,
+  "date_range": {
+    "start": "2010-07-18T00:00:00",
+    "end": "2024-08-11T00:00:00"
+  },
+  "current_metrics": {
+    "btc_price": 58719.484375,
+    "social_risk": 0.4912852639102032,
+    "risk_label": "Moderate"
+  },
+  "statistics": {
+    "mean_risk": 0.4656334890056431,
+    "max_risk": 0.8464797411027362,
+    "min_risk": 0.10852200712351581,
+    "price_min": 0.05,
+    "price_max": 73083.5
+  },
+  "risk_weights": {
+    "fear_greed": 0.35,
+    "google_trends": 0.2,
+    "price_volatility": 0.25,
+    "price_momentum": 0.2
+  },
+  "data_sources": [
+    "Bitcoin Historical Price (GitHub: Habrador/Bitcoin-price-visualization)",
+    "Fear and Greed Index (GitHub: whit3rabbit/fear-greed-data)",
+    "Google Trends Bitcoin Search (GitHub: guptamadhav/Google-Trends-Data)",
+    "Bitcoin Comprehensive Metrics (GitHub: Yrzxiong/Bitcoin-Dataset)"
+  ]
+}
